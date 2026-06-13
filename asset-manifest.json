@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/weather-ai/static/css/main.9a2ebbbb.css",
+    "main.js": "/weather-ai/static/js/main.be9c527f.js",
+    "static/js/453.5fb9c19f.chunk.js": "/weather-ai/static/js/453.5fb9c19f.chunk.js",
+    "static/media/IBMPlexSansArabic-Light.ttf": "/weather-ai/static/media/IBMPlexSansArabic-Light.aa55eba7688dd5e192a3.ttf",
+    "static/media/IBMPlexSansArabic-Regular.ttf": "/weather-ai/static/media/IBMPlexSansArabic-Regular.384cad38115f7532a957.ttf",
+    "index.html": "/weather-ai/index.html",
+    "main.9a2ebbbb.css.map": "/weather-ai/static/css/main.9a2ebbbb.css.map",
+    "main.be9c527f.js.map": "/weather-ai/static/js/main.be9c527f.js.map",
+    "453.5fb9c19f.chunk.js.map": "/weather-ai/static/js/453.5fb9c19f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9a2ebbbb.css",
+    "static/js/main.be9c527f.js"
+  ]
+}
